@@ -1,0 +1,26 @@
+/* Hero Section styling */
+.hero-carousel img {
+    height: 80vh;
+    object-fit: cover;
+}
+
+/* Custom spacing utility */
+.section-padding {
+    padding: 60px 0;
+}
+
+/* Hero caption styling for better readability */
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Card hover effect (Optional bonus) */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
